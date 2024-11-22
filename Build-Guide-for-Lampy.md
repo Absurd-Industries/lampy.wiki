@@ -1,0 +1,88 @@
+Welcome to the step-by-step guide for building your very own **Lampy**, the ambient workspace shroomfriend! This guide will walk you through the entire process, from preparing the components to assembling and celebrating your creation. 🚀
+
+---
+
+## Index
+1. [Clone the Firmware Repository](#1-clone-the-firmware-repository)
+2. [Prepare the Xiao ESP32C3](#2-prepare-the-xiao-esp32c3)
+3. [Connect JST Connector](#3-connect-jst-connector)
+4. [Cut the LED Strip](#4-cut-the-led-strip)
+5. [Test the Setup](#5-test-the-setup)
+6. [Prepare the Copper Pipe](#6-prepare-the-copper-pipe)
+7. [Print the Base Parts](#7-print-the-base-parts)
+8. [Assemble the Lampy](#8-assemble-the-lampy)
+9. [Celebrate!](#9-celebrate)
+
+---
+
+## 1. Clone the Firmware Repository
+- **Step:** Clone the Lampy firmware repository onto your local machine.
+- **Repository Link:** [Insert Repository Link Here]
+- ```bash
+  git clone <repository-link>
+  ```
+- Add an image/video here to show how to clone the repo. 📸
+
+---
+
+## 2. Prepare the Xiao ESP32C3
+- **Step:** Get a Xiao ESP32C3 and flash it with the downloaded firmware.
+- Add flashing instructions and an image/video demonstrating the process.
+
+---
+
+## 3. Connect JST Connector
+- **Step:** Connect the JST connector to the following pins on the Xiao ESP32C3:
+  - PWR
+  - GND
+  - D4
+- Add a diagram/image showing the connections.
+
+---
+
+## 4. Cut the LED Strip
+- **Step:** Cut 72 LEDs from a WS2812B strip.
+- Add a picture/video demonstrating the cutting process. ✂️
+
+---
+
+## 5. Test the Setup
+- **Step:**
+  1. Attach the other end of the JST connector to the WS2812B strip.
+  2. Power on the Xiao ESP32C3 using a Type C cable.
+  3. Test the various modes by turning the setup on and off.
+- Add troubleshooting tips and images/videos to guide testing.
+
+---
+
+## 6. Prepare the Copper Pipe
+- **Step:**
+  1. Cut a 16 mm OD copper pipe to 12 cm length.
+  2. Deburr the pipe with sandpaper and files for smooth edges.
+- Add pictures/videos to show the process. 🛠️
+
+---
+
+## 7. Print the Base Parts
+- **Step:** Download and print the base parts.
+- **Thingiverse Link:** [Insert Link Here]
+- Add pictures of the printed parts and a link to the STL files.
+
+---
+
+## 8. Assemble the Lampy
+- **Step:** Assemble all the parts together.
+- Include detailed assembly instructions with images/videos. 🔧
+
+---
+
+## 9. Celebrate!
+- 🎉 You’ve built your own Lampy! Share your creation with the world.
+- Add a placeholder for a celebratory image/video.
+
+---
+
+### Notes
+- Feel free to reach out to the **Absurd Industries** community for any questions or help: [Discord Link](https://discord.gg/DUSUtguG2H).
+
+Copyleft 🌀 **Absurd Industries**. Keep making life fun and absurd! 🤘
