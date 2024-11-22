@@ -26,8 +26,13 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 ---
 
 ## 2. Prepare the Xiao ESP32C3
-- **Step:** Get a Xiao ESP32C3 and flash it with the downloaded firmware.
-- Add flashing instructions and an image/video demonstrating the process.
+- **Step: 1.** Get a Xiao ESP32C3 and plug it into your computer.
+![connect-xiao-to-your-computer](https://github.com/user-attachments/assets/a6b373b0-1b6b-49b2-b815-bfc53e92d951)
+- **Step: 2.** Open Arduino and find the Xiao under port ([use this guide to setup esp32 boards for your Arduino IDE if this is your first time using the Xiao](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/#getting-started))
+![arduino-xiao-port](https://github.com/user-attachments/assets/5c73a1f6-204d-4379-8ffa-2e2e29ca079c)
+- **Step: 3.** Flash the XIAO with the firmware
+![xiao-flash](https://github.com/user-attachments/assets/ffa0ac30-01c7-4415-8e95-fb16240016af)
+
 
 ---
 
