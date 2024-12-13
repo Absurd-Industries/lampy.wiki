@@ -62,8 +62,11 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 
 ## 6. Prepare the Copper Pipe
 - **Step:**
-  1. Cut a 16 mm OD copper pipe to 12 cm length.
+  1. Cut a 16 mm OD copper pipe to 125 mm length.
+![image](https://github.com/user-attachments/assets/78aa8c21-f7f3-4a29-8228-e27711935771)
+
   2. Deburr the pipe with sandpaper and files for smooth edges.
+
 - Add pictures/videos to show the process. 🛠️
 
 ---
