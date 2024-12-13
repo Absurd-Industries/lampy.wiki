@@ -71,14 +71,15 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 
 ---
 
-## 7. Print the Base Parts
-- **Step:** Download and print the base parts.
-- **Thingiverse Link:** [Insert Link Here]
-- Add pictures of the printed parts and a link to the STL files.
+## 7. Prepare the Base
+- **Step 1:** [Download and print the base parts.](https://www.thingiverse.com/thing:6868550)
+- **Step 2:** Use glue drops to attach the base to the center of the wooden coaster.
+- **Step 3:** Hold the base and drill holes at the diagonal corners of the printed base + wooden coaster.
+- **Step 4:** Use two mild steel self-tapping screws to secure the base to the wooden coaster.
 
 ---
 
-## 8. Assemble the Lampy
+## 8. Assemble the Helix
 - **Step:** Assemble all the parts together.
 - Include detailed assembly instructions with images/videos. 🔧
 
