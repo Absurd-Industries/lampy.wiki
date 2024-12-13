@@ -93,5 +93,3 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 
 ### Notes
 - Feel free to reach out to the **Absurd Industries** community for any questions or help: [Discord Link](https://discord.gg/DUSUtguG2H).
-
-Copyleft 🌀 **Absurd Industries**. Keep making life fun and absurd! 🤘
