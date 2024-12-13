@@ -1,0 +1,1 @@
+Copyleft 🌀 Absurd Industries. Keep making life fun and absurd! 🤘
