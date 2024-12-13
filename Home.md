@@ -66,8 +66,8 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 ![image](https://github.com/user-attachments/assets/78aa8c21-f7f3-4a29-8228-e27711935771)
 
   2. Deburr the pipe with sandpaper and files for smooth edges.
+https://youtube.com/shorts/UD8cO97pRaU?si=v7hCAsfGFI5oSQZJ
 
-- Add pictures/videos to show the process. 🛠️
 
 ---
 
