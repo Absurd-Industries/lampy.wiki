@@ -18,8 +18,7 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 
 ## 0. Gather the Supplies
 ![absurd scratchpad](https://github.com/user-attachments/assets/2e04dc6f-d27e-4766-a7a2-7d5e6667787a)
-
-
+![lampy-deconstructed-tools](https://github.com/user-attachments/assets/7f285de7-a1f3-45d6-8ed7-b047880e7b92)
 
 ## 1. Clone the Firmware Repository
 - **Step:** Clone the Lampy firmware repository onto your local machine.
