@@ -18,7 +18,6 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 
 ## 0. Gather the Supplies
 ![absurd scratchpad](https://github.com/user-attachments/assets/2e04dc6f-d27e-4766-a7a2-7d5e6667787a)
-![lampy-deconstructed-tools](https://github.com/user-attachments/assets/473465fb-4545-4b25-affe-ac8e601b8cc6)
 
 
 
