@@ -3,6 +3,7 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 ---
 
 ## Index
+0. [Gather the Supplies](#0-gather-the-supplies)
 1. [Clone the Firmware Repository](#1-clone-the-firmware-repository)
 2. [Prepare the Xiao ESP32C3](#2-prepare-the-xiao-esp32c3)
 3. [Connect JST Connector](#3-connect-jst-connector)
@@ -14,6 +15,10 @@ Welcome to the step-by-step guide for building your very own **Lampy**, the ambi
 9. [Celebrate!](#9-celebrate)
 
 ---
+
+## 0. Gather the Supplies
+![absurd scratchpad](https://github.com/user-attachments/assets/2e04dc6f-d27e-4766-a7a2-7d5e6667787a)
+
 
 ## 1. Clone the Firmware Repository
 - **Step:** Clone the Lampy firmware repository onto your local machine.
