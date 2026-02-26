@@ -19,5 +19,5 @@ Once you've received your Lampy, follow these steps to customize Lampy's modes:
 
 5. Go to [http://lampy.local](http://lampy.local/) on your browser to open Lampy's UI :)
 
-<img width="1344" height="834" alt="Screenshot 2026-02-26 at 1 25 17 PM" src="https://github.com/user-attachments/assets/6ff9a7a4-b663-4861-96fe-9dc6b16a4260" />
+<img alt="Screenshot 2026-02-26 at 1 25 17 PM" src="https://github.com/user-attachments/assets/6ff9a7a4-b663-4861-96fe-9dc6b16a4260" />
 
